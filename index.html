@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Stack Tower of Hanoi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Tower of Hanoi Stack Simulation</h1>
+        
+        <div class="controls">
+            <input type="number" id="disks" value="3" min="1" max="5">
+            <button onclick="initGame()">New Game</button>
+            <button onclick="solveGame()">Auto Solve</button>
+            <button onclick="resetGame()">Reset</button>
+        </div>
+        
+        <div class="game-area">
+            <div class="peg" id="peg0">
+                <div class="base"></div>
+            </div>
+            <div class="peg" id="peg1">
+                <div class="base"></div>
+            </div>
+            <div class="peg" id="peg2">
+                <div class="base"></div>
+            </div>
+        </div>
+        
+        <div class="moves">
+            <h3>Moves: <span id="moveCount">0</span></h3>
+            <div id="moveLog"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
